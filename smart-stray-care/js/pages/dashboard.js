@@ -1,0 +1,3 @@
+guard('user');
+$('#c').innerHTML=[['My reports',db.reports,'track','clipboard-check'],['Adoption requests',db.adoptions,'adopt','house-heart'],['My donations',db.donations,'donate','gift']].map(([t,l,p,i])=>`<div class="col-md-4"><a class="box d-block stat text-decoration-none text-reset" href="${p}.html"><div class="ico"><i class="bi bi-${i}"></i></div><b>${l.filter(x=>x.user===me.id).length}</b>${t}</a></div>`).join('');
+$('#n').innerHTML=db.notes.filter(n=>n.user===me.id).slice(0,8).map(n=>`<p class="mb-1">${esc(n.text)} <small class="text-muted">${n.at}</small></p>`).join('')||'<p class="m-0">No updates yet.</p>';

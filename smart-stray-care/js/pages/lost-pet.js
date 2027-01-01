@@ -1,0 +1,4 @@
+function draw(){const q=formData($('#f')),has=(v,s)=>String(v).toLowerCase().includes(s.toLowerCase());
+const l=db.animals.filter(a=>!a.hidden&&a.status!=='Adopted'&&(q.type==='Any'||a.type===q.type)&&has(a.color,q.color)&&has(a.area,q.area)&&(!q.date||a.date>=q.date));
+$('#res').innerHTML=l.map(a=>`<div class="col-sm-6 col-lg-3"><div class="box pet h-100"><img src="${img(a.pic)}" alt="${esc(a.type)}"><div class="p-3"><h4>${esc(a.name)}</h4>${esc(a.type)} · ${esc(a.color)}<div><i class="bi bi-geo-alt"></i> ${esc(a.area)} · ${a.date}</div><small>ID ${a.id} — WhatsApp admin: ${esc(db.settings.whatsapp)}</small></div></div></div>`).join('')||'<div class="col-12"><div class="box text-center">No match found. Try fewer or different filters.</div></div>'}
+$('#f').onsubmit=e=>{e.preventDefault();draw()};$('#f').onreset=()=>setTimeout(draw);draw();

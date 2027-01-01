@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Report an animal | Smart Stray Care</title>
+<link rel="icon" href="images/logo.svg">
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="report">
+<main>
+<section class="hero " style="background-image:url(images/report.jpg)"><div class="container"><div class="eyebrow">Rescue request</div><h1>Report an animal in need</h1><p class="lead">Clear photos and an exact location help the team reach faster. Stuck? Use the chat button.</p></div></section><div class="container" style="max-width:860px"><form id="f" class="box row g-3 m-0"><div class="col-md-6"><label class="form-label" for="f_type">Animal type</label><select class="form-select" id="f_type" name="type"><option>Dog</option><option>Cat</option><option>Bird</option><option>Other</option></select></div><div class="col-md-6"><label class="form-label" for="f_condition">Condition</label><select class="form-select" id="f_condition" name="condition"><option>Injured</option><option>Sick</option><option>Hungry</option><option>Abused</option></select></div><div class="col-12"><label class="form-label" for="desc">Description</label><textarea class="form-control" id="desc" name="description" rows="3" required></textarea></div><div class="col-md-6"><label class="form-label" for="f_area">Area</label><input class="form-control" id="f_area" name="area" type="text" required></div><div class="col-md-6"><label class="form-label" for="f_address">Address</label><input class="form-control" id="f_address" name="address" type="text" required></div><div class="col-md-6"><label class="form-label" for="f_landmark">Nearby landmark</label><input class="form-control" id="f_landmark" name="landmark" type="text" required></div><div class="col-md-6"><label class="form-label" for="f_contact">Contact number</label><input class="form-control" id="f_contact" name="contact" type="tel" required pattern="[0-9+\- ]{10,15}"></div><div class="col-12"><label class="form-label" for="pics">Pictures (JPG or PNG, up to 3, max 5 MB each)</label><input class="form-control" id="pics" type="file" accept="image/jpeg,image/png" multiple><div id="pv" class="d-flex gap-2 mt-2"></div></div><div><button class="btn btn-ac btn-lg">Submit report</button></div></form></div>
+</main>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages/report.js"></script>
+</body>
+</html>

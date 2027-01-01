@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login | Smart Stray Care</title>
+<link rel="icon" href="images/logo.svg">
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="auth">
+<main>
+<section class="hero " style="background-image:url(images/auth.jpg)"><div class="container"><div class="eyebrow">Secure access</div><h1>Sign in to your account</h1><p class="lead">Log in to report, track, adopt and donate.</p></div></section><div class="container" style="max-width:720px"><div class="box"><ul class="nav nav-pills mb-3"><li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#login">Login</button></li><li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#register" id="rt">Sign up</button></li><li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#forgot">Forgot password</button></li></ul><div class="tab-content"><div class="tab-pane active" id="login"><form id="lf" class="row g-3"><div class="col-md-6"><label class="form-label" for="f_email">Email</label><input class="form-control" id="f_email" name="email" type="email" required></div><div class="col-md-6"><label class="form-label" for="f_pass">Password</label><input class="form-control" id="f_pass" name="pass" type="password" required></div><div><button class="btn btn-ac">Login</button></div></form><hr><p class="mb-2 small">Demo accounts (password Demo@123):</p><div id="demo"></div></div><div class="tab-pane" id="register"><form id="rf" class="row g-3"><div class="col-md-6"><label class="form-label" for="f_name">Full name</label><input class="form-control" id="f_name" name="name" type="text" required></div><div class="col-md-6"><label class="form-label" for="f_email2">Email</label><input class="form-control" id="f_email2" name="email2" type="email" required></div><div class="col-md-6"><label class="form-label" for="f_phone">Phone</label><input class="form-control" id="f_phone" name="phone" type="tel" required pattern="[0-9+\- ]{10,15}"></div><div class="col-md-6"><label class="form-label" for="f_role">Account type</label><select class="form-select" id="f_role" name="role"><option>General user / Donor</option><option>Rescue team</option><option>Veterinarian</option></select></div><div class="col-12"><label class="form-label" for="f_pass2">Password</label><input class="form-control" id="f_pass2" name="pass2" type="password" required></div><small>At least 8 characters with a capital letter, a number and a symbol.</small><div><button class="btn btn-ac">Create account</button></div></form></div><div class="tab-pane" id="forgot"><form id="ff" class="row g-3"><div class="col-12"><label class="form-label" for="f_email3">Registered email</label><input class="form-control" id="f_email3" name="email3" type="email" required></div><div><button class="btn btn-ac">Send reset link</button></div></form></div></div></div></div>
+</main>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages/login.js"></script>
+</body>
+</html>

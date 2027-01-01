@@ -1,0 +1,2 @@
+guard();const f=$('#f').elements;f.name.value=me.name;f.phone.value=me.phone;f.email.value=me.email;
+$('#f').onsubmit=e=>{e.preventDefault();const d=formData(e.target);if(d.pass&&!/^(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}$/.test(d.pass))return toast('Password needs 8+ characters, a capital, a number and a symbol.');me.name=d.name;me.phone=d.phone;if(d.pass)me.pass=d.pass;save();toast('Profile updated.')};
